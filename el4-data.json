@@ -145,6 +145,28 @@
         "faq-10",
         "faq-11"
       ]
+    },
+    {
+      "id": "vid-6",
+      "title": "Graphing Log Functions by Hand: y=log_4(x)",
+      "url": "https://youtu.be/rhKEpY_K6gM",
+      "description": "Graphs y = log_4(x) by hand from a table: the x-intercept at (1, 0), the vertical asymptote x = 0, and why there is no horizontal asymptote.",
+      "category": "parent-and-inverse",
+      "relatedFaqs": [
+        "faq-3",
+        "faq-5"
+      ]
+    },
+    {
+      "id": "vid-7",
+      "title": "Graphing Log Functions by Hand: y=2log_(3)(x+1)-3",
+      "url": "https://youtu.be/Tb8EoXjDf_0",
+      "description": "Graphs a transformed log function by hand: shift the asymptote first, then move key points for the stretch and shifts.",
+      "category": "transformations",
+      "relatedFaqs": [
+        "faq-12",
+        "faq-13"
+      ]
     }
   ],
   "apps": [],
